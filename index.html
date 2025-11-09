@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kushal - Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Gunala Kushal Goud</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1>Hi, I'm Kushal</h1>
+                    <p class="subtitle">Computer Science Student & Aspiring Software Developer</p>
+                    <p class="intro-text">Passionate about building efficient, user-friendly applications and solving complex problems through code.</p>
+                    <a href="#projects" class="cta-button">View My Work</a>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-photo-container">
+                        <img src="/public/pic.jpg?height=300&width=300" alt="Kushal - Computer Science Student" class="profile-photo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>About Me</h2>
+            <p>
+                I am a B.Tech Computer Science and Engineering student at the <strong>Indian Institute of Technology Indore</strong>. I am passionate about software development, competitive programming, and web technologies. I enjoy building efficient and user-friendly applications and am always eager to learn new skills and contribute to innovative projects.
+            </p>
+        </section>
+
+        <section id="skills" class="content-section">
+            <h2>Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <ul>
+                        <li>C++</li>
+                        <li>Python</li>
+                        <li>Javascript</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Frameworks & Libraries</h3>
+                    <ul>
+                        <li>NEXTjs</li>
+                        <li>React</li>
+                        <li>TailwindCSS</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Databases & Tools</h3>
+                    <ul>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>MySQL (Elementary)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="content-section">
+            <h2>Experience</h2>
+            <div class="experience-item">
+                <h3>Associate, Computer Science and Engineering Students Association, IIT Indore</h3>
+                <p class="date">Feb 2025 - Present</p>
+                 <ul>
+                    <li>Assisted in organizing departmental workshops and academic events to foster a better learning environment for peers.</li>
+                    <li>Acted as a liaison between the student body and faculty to address academic concerns and provide feedback on curriculum.</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <h3>Volunteer, Competitive Programming Division, Programming Club, IIT Indore</h3>
+                <p class="date">April 2025 - Present</p>
+                <ul>
+                    <li>Contributed to organizing coding contests and problem-solving sessions for the campus community.</li>
+                    <li>Helped mentor junior members, providing guidance on algorithms and data structures to improve their competitive programming skills.</li>
+                </ul>
+            </div>
+             <div class="experience-item">
+                <h3>Member, Web Development Team, E-Summit 2025, IIT Indore</h3>
+                <p class="date">E-Summit 2025</p>
+                <ul>
+                    <li>Collaborated with the team to develop and maintain the official website for E-Summit 2025.</li>
+                    <li>Ensured the website was responsive, user-friendly, and effectively communicated event details to participants and speakers.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section">
+            <h2>My Projects</h2>
+            <div class="projects-container">
+                <div class="project-card">
+                    <h3>Campus-Sync: Timetable Management App</h3>
+                    <p>IITI Summer of Code, Team Project. Implemented authentication (NextAuth), frontend/backend (Next.js), and MongoDB. Designed responsive UI with Tailwind CSS & ShadCN. Built modules for courses, enrollment, and notifications.</p>
+                    <p><strong>Technologies:</strong> Next.js, NextAuth, MongoDB, Tailwind CSS, Vercel</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View on GitHub</a>
+                        <a href="#" class="project-link demo">Live Demo</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Todo List</h3>
+                    <p>Built a responsive task management application with features to add, edit, delete, and mark tasks as completed. Developed using React.js for dynamic UI updates and state management with React hooks.</p>
+                    <p><strong>Technologies:</strong> React.js, Tailwind CSS, React Hooks</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View on GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Weather Website</h3>
+                    <p>A responsive weather web application that fetches real-time weather data using the OpenWeather API. Developed using HTML, CSS and JavaScript.</p>
+                    <p><strong>Technologies:</strong> HTML, CSS, JavaScript, OpenWeather API</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View on GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>Get In Touch</h2>
+            <p>I'm currently looking for new opportunities. Feel free to reach out!</p>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+            <div class="social-links">
+                <a href="mailto:kushalgunala@gmail.com">Email</a> | <a href="https://linkedin.com/in/kushal-gunala" target="_blank">LinkedIn</a> | <a href="#" target="_blank">GitHub</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Kushal. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
